@@ -1,0 +1,32 @@
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  margin-left: 400px;
+}
+
+.wash-button {
+  padding: 10px 20px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.car-wash {
+  background-color: #007bff; /* Blue */
+}
+
+.scooty-wash {
+  background-color: #28a745; /* Green */
+}
+
+.truck-wash {
+  background-color: #ffc107; /* Yellow */
+}
+
+.wash-button:hover {
+  opacity: 0.8;
+}
